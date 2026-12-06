@@ -1,0 +1,59 @@
+# Data directories (large files, generated output)
+data/
+!data/.gitkeep
+data/images/
+data/raw_text/
+data/chapters/
+data/chunks/
+data/embeddings/
+data/combined.txt
+
+# Model files (large binaries)
+*.gguf
+*.bin
+*.safetensors
+
+# Archives
+*.zip
+*.tar.gz
+*.tar
+
+# Virtual environments
+venv*/
+.venv*/
+env*/
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Ollama model cache (if local)
+/usr/share/ollama/.ollama/models/
+~/.ollama/models/
+
+# Output directories from old structure (if still present)
+out_photos/
+outtext/
+spliteddocx/
+outdocx/
